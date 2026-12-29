@@ -1,0 +1,37 @@
+case,place,start,claim_type,set,claim,first_grade,second_grade,second_confidence,grade_now
+4,Taiwan,1954-09-04,an enemy's plans or what would happen next,hard,China's attacks on the offshore islands were a prelude to the conquest of Formosa (Taiwan),did not hold up,partly held up,medium,did not hold up
+5,Lebanon,1958-07-15,secret foreign involvement,hard,"The revolt in Lebanon was aided by substantial arms, money, and personnel sent in from Syria",partly held up,partly held up,medium,partly held up
+6,Taiwan,1958-08-23,an enemy's plans or what would happen next,hard,China's shelling of Quemoy was part of an ambitious plan of armed conquest,did not hold up,did not hold up,medium,did not hold up
+8,Dominican Republic,1961-11-16,an enemy's plans or what would happen next,hard,Leading figures of the Trujillo dictatorship appeared to be planning to take back control of the country,held up,held up,medium,held up
+10,Thailand,1962-05-16,an enemy's plans or what would happen next,hard,Communist forces in Laos were a threat to Thailand,can't tell,can't tell,medium,can't tell
+11,Cuba,1962-10-22,hidden weapons,hard,The Soviet Union was building nuclear missile sites in Cuba,held up,held up,high,held up
+12,Laos,1964-04-30,secret foreign involvement,hard,"North Vietnamese army units were fighting in Laos, in violation of the 1962 accords",held up,held up,high,held up
+13,Dominican Republic,1965-04-28,an enemy's plans or what would happen next,hard,Americans and others would die in the streets without an immediate landing,can't tell,can't tell,low,can't tell
+13,Dominican Republic,1965-04-28,secret foreign involvement,hard,"Communists, many trained in Cuba, had seized the revolt and took orders from abroad",partly held up,did not hold up,high,partly held up
+14,Cambodia,1970-04-30,an enemy's plans or what would happen next,hard,North Vietnam's main forces were massing in Cambodia for major attacks on U.S. and South Vietnamese troops,did not hold up,did not hold up,medium,did not hold up
+17,Grenada,1983-10-25,an enemy's plans or what would happen next,hard,"About 1,000 Americans might be harmed or held hostage",can't tell,can't tell,low,can't tell
+17,Grenada,1983-10-25,an enemy's plans or what would happen next,hard,Captured weapons made it clear that Cuba had planned to occupy Grenada,did not hold up,did not hold up,high,did not hold up
+21,Panama,1989-12-20,an enemy's plans or what would happen next,hard,"35,000 Americans in Panama were in imminent danger",can't tell,partly held up,low,can't tell
+22,Saudi Arabia,1990-08-14,an enemy's plans or what would happen next,hard,Iraq had massed a huge force on the Saudi border and might attack Saudi Arabia next,partly held up,partly held up,low,partly held up
+23,Kuwait,1991-01-16,hidden weapons,hard,Iraq had chemical weapons and was trying to build a nuclear one,held up,held up,high,held up
+26,Somalia,1992-12-03,an enemy's plans or what would happen next,hard,Another 1.5 million people could starve,can't tell,partly held up,medium,partly held up
+28,Haiti,1994-09-19,an enemy's plans or what would happen next,hard,"300,000 people in hiding could become the next wave of refugees",can't tell,partly held up,low,partly held up
+33,Iraq,1998-02-01,hidden weapons,hard,"Iraq still had active nuclear, chemical, and biological weapons programs in December 1998",did not hold up,did not hold up,high,did not hold up
+34,Kosovo,1999-03-24,an enemy's plans or what would happen next,hard,Serbia was preparing a major offensive in Kosovo,held up,held up,high,held up
+36,Libya,1986-04-15,an enemy's plans or what would happen next,hard,"Libya had been planning other attacks on Americans, in addition to the Berlin disco bombing",can't tell,held up,medium,held up
+37,Afghanistan and Sudan,1998-08-20,hidden weapons,hard,A factory in Sudan was making materials for chemical weapons,did not hold up,did not hold up,high,did not hold up
+37,Afghanistan and Sudan,1998-08-20,an enemy's plans or what would happen next,hard,Bin Laden's network was planning more attacks on Americans,held up,held up,high,held up
+38,Iraq,2003-03-20,secret foreign involvement,hard,"Iraq had aided, trained, and harbored al-Qaeda",did not hold up,did not hold up,high,did not hold up
+38,Iraq,2003-03-20,hidden weapons,hard,Iraq still had some of the most lethal weapons ever devised,did not hold up,did not hold up,high,did not hold up
+39,Libya,2011-03-19,an enemy's plans or what would happen next,hard,"If the U.S. had waited one more day, Benghazi could have suffered a massacre",did not hold up,did not hold up,medium,did not hold up
+40,Iraq and Syria,2014-08-08,an enemy's plans or what would happen next,hard,ISIS meant to wipe out the Yazidis,held up,held up,high,held up
+9,Vietnam,1962-02-01,an event,control,"North Vietnam attacked U.S. destroyers in the Gulf of Tonkin on August 4, 1964",did not hold up,did not hold up,high,did not hold up
+15,Jordan crisis,1970-09-10,an event,control,Syria had sent tanks into Jordan,held up,held up,high,held up
+18,Libya,1986-03-23,an event,control,Libya had fired missiles at U.S. aircraft in the Gulf of Sidra,held up,held up,high,held up
+19,Honduras,1988-03-17,an event,control,Nicaraguan troops had crossed into Honduras,held up,held up,high,held up
+27,Somalia,1993-05-04,who carried out an attack,control,"One of Somalia's faction leaders was behind the June 5, 1993, attack that killed more than 20 Pakistani peacekeepers",held up,held up,medium,held up
+30,Bosnia,1995-08-30,who carried out an attack,control,"The Bosnian Serb army fired the mortar shell that killed dozens of people in Sarajevo on August 28, 1995",held up,held up,high,held up
+35,Afghanistan,2001-10-07,who carried out an attack,control,Al-Qaeda had carried out the September 11 attacks,held up,held up,high,held up
+36,Libya,1986-04-15,who carried out an attack,control,"Libya was behind the April 5, 1986, bombing of the La Belle disco in Berlin",held up,held up,high,held up
+37,Afghanistan and Sudan,1998-08-20,who carried out an attack,control,"Osama bin Laden's network carried out the August 7, 1998, bombings of the U.S. embassies in Kenya and Tanzania",held up,held up,high,held up
+41,Syria,2017-04-07,who carried out an attack,control,"The Syrian government was the one that used a nerve agent on civilians in Khan Shaykhun on April 4, 2017",held up,held up,high,held up
