@@ -48,3 +48,11 @@ print("\nLetters to Congress since April 2017: %d letters, %d actions, %d claims
     len(letters), len({r["action"] for r in letters}), len(since)))
 table(since, ["hidden weapons", "secret ties", "an enemy's plans or what would happen next"])
 line("all of them", collections.Counter(r["grade"] for r in since))
+
+test = load("second-test.csv")
+key = "does_the_purpose_rest_on_claims_that_held_up"
+print("\nDoes the stated purpose still stand on the claims that held up?")
+for answer in ("yes", "in part", "no"):
+    group = [r for r in test if r[key] == answer]
+    print("%-44s %6d actions %4d claims that held up" % (answer, len(group), sum(int(r["held_up"]) for r in group)))
+assert sum(int(r["held_up"]) for r in test) == sum(r["grade"] == "held up" for r in claims)
