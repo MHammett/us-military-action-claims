@@ -41,6 +41,8 @@ rows = load("story-changes.csv")
 changed = [r for r in rows if r["changed"] == "yes"]
 print("1948 to 2017: the story changed in %d of %d actions" % (len(changed), len(rows)))
 print("  first change:", dict(collections.Counter(r["kind_of_first_change"] for r in changed)))
+close = [r for r in changed if r.get("close_call")]
+print("  close calls: %d; without them, %d of %d changed" % (len(close), len(changed) - len(close), len(rows)))
 days = sorted((int(r["days_until_the_change"]), r["place"], r["start"][:4]) for r in changed)
 print("  days until the first change:")
 for d in days:

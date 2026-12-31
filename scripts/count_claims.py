@@ -56,3 +56,26 @@ for answer in ("yes", "in part", "no"):
     group = [r for r in test if r[key] == answer]
     print("%-44s %6d actions %4d claims that held up" % (answer, len(group), sum(int(r["held_up"]) for r in group)))
 assert sum(int(r["held_up"]) for r in test) == sum(r["grade"] == "held up" for r in claims)
+
+# The second reading of the same statements and letters, done to test the first.
+more = load("broader-claims.csv")
+threat = "a hidden or future threat"
+
+
+def share(label, grades):
+    c = collections.Counter(grades)
+    n, open_ = sum(c.values()), c["can't tell"]
+    print("%-32s %3d claims, held up %2d, partly %2d, did not %d, can't tell %2d; without the last, %d of %d" % (
+        label, n, c["held up"], c["partly held up"], c["did not hold up"], open_, c["held up"], n - open_))
+
+
+first = [r["grade"] for r in claims if r["claim_type"] in kinds[2:]]
+second = [r["grade"] for r in more if r["source"] == "statement" and r["claim_type"] == threat]
+first_letters = [r["grade"] for r in since]
+second_letters = [r["grade"] for r in more if r["source"] == "letter"]
+print("\nHidden or future threats, with the second reading")
+share("statements, first reading", first)
+share("statements, second reading", second)
+share("statements, both", first + second)
+share("letters, both", first_letters + second_letters)
+print("events in the second reading:", dict(collections.Counter(r["grade"] for r in more if r["claim_type"] == "an event")))
