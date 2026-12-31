@@ -13,7 +13,7 @@ Data behind two forthcoming mikehammett.net articles by Mike Hammett: one on how
 | An enemy's plans, or what would happen next | 17 | 5 | 3 | 5 | 4 |
 | **The last three rows together (hidden or future threats)** | **26** | **8** | **5** | **9** | **4** |
 
-The letters since April 2017 hold 11 claims about hidden or future threats. Five held up, four partly held up, and two did not.
+The letters since April 2017 hold 11 claims about hidden or future threats. Five held up, five partly held up, and one did not.
 
 ### Did the true claims back the stated purpose?
 
@@ -52,7 +52,7 @@ U.S. records can count against a claim but not for it.
 
 An AI model did the first grading, working from the sources. A second AI grader, in a separate session with no web access, graded the 26 claims about hidden or future threats without seeing those grades and agreed on 20 of them. It also agreed on all ten easier claims mixed in as a check. Looking up the sources behind the six differences changed three grades. The second grader worked from memory, and most of its written reasons were never checked against a source, so `second-grading.csv` gives its grades and leaves the reasons out.
 
-On December 29, 2026, the first model went back through the statement and the evidence behind every claim. No grade changed, and ten claims got better sources. It had made the grades itself, so that tested the sources and added no new opinion. That evening, a review of the article on official reasons, also by AI, led to better sources for two more claims on the main list (Iraq in 1991 and Kosovo in 1999). It also changed one grade on the list of letters. The claim that Nicolás Maduro led the Cartel de los Soles went from "did not hold up" to "partly held up," because reporting from outside the government backs one part of it. On December 30, a second reading of all 39 statements turned up one reason that the list had left out, and it is now the 70th claim. President Obama said in August 2014 that ISIS had neared Erbil, where Americans were working. It held up. The same model made the second test that day, and it has had no second grader. No person has checked the grades or the second test.
+On December 29, 2026, the first model went back through the statement and the evidence behind every claim. No grade changed, and ten claims got better sources. It had made the grades itself, so that tested the sources and added no new opinion. That evening, a review of the article on official reasons, also by AI, led to better sources for two more claims on the main list (Iraq in 1991 and Kosovo in 1999). It also changed one grade on the list of letters. The claim that Nicolás Maduro led the Cartel de los Soles went from "did not hold up" to "partly held up," because reporting from outside the government backs one part of it. On December 30, a second reading of all 39 statements turned up one reason that the list had left out, and it is now the 70th claim. President Obama said in August 2014 that ISIS had neared Erbil, where Americans were working. It held up. The same model made the second test that day, and it has had no second grader. On December 31, another review by AI changed a second grade on the list of letters. The claim that Iran was still seeking the means to have nuclear weapons in March 2026 went from "did not hold up" to "partly held up," because the Associated Press had reported that Iran would not let UN inspectors into the bombed sites or hand over its uranium enriched close to weapons grade. No person has checked the grades or the second test.
 
 The grades are judgment calls. Libya in 2011, Taiwan in 1954 and 1955, the Dominican Republic in 1965, and Cambodia in 1970 are the easiest to argue with. In the second test, they are Cambodia in 1970, Haiti in 1994, Iraq in 1998, Thailand in 1962, and both Taiwan cases.
 
@@ -81,7 +81,7 @@ python3 -I scripts/compare_grades.py
 - Neither list includes covert operations, so these totals do not measure how often the government misleads.
 - Only the first explanation of each action was tested. Reasons that officials added later are not counted.
 - The groups that matter most are small. Five claims are about hidden weapons, and four are about secret foreign involvement.
-- Links were checked on December 29, 2026, and the two added since then on December 30. Ten of the 171 sit on three sites that would not open in that check (UPI's archive, GV Wire, and the UN refugee agency). Six of the ten had been read earlier the same day, and other sources back what the other four say.
+- Links were checked on December 29, 2026, the two added next on December 30, and two more on December 31. Ten of the 173 sit on three sites that would not open in that check (UPI's archive, GV Wire, and the UN refugee agency). Six of the ten had been read earlier the same day, and other sources back what the other four say.
 
 ## License
 
