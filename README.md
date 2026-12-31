@@ -6,28 +6,75 @@ Data behind two forthcoming mikehammett.net articles by Mike Hammett: one on how
 
 | Kind of claim, 1948 to 2017 | Claims | Held up | Partly | Did not | Can't tell |
 |---|---|---|---|---|---|
-| An event | 38 | 37 | 0 | 1 | 0 |
+| An event | 38 | 35 | 2 | 1 | 0 |
 | Who carried out an attack | 6 | 6 | 0 | 0 | 0 |
 | Hidden weapons | 5 | 2 | 0 | 3 | 0 |
-| Secret foreign involvement | 4 | 1 | 2 | 1 | 0 |
-| An enemy's plans, or what would happen next | 17 | 5 | 3 | 5 | 4 |
-| **The last three rows together (hidden or future threats)** | **26** | **8** | **5** | **9** | **4** |
+| Secret foreign involvement | 4 | 2 | 2 | 0 | 0 |
+| An enemy's plans, or what would happen next | 17 | 5 | 5 | 2 | 5 |
+| **The last three rows together (hidden or future threats)** | **26** | **9** | **7** | **5** | **5** |
+
+The two events that partly held up were real, and a president added something to each: Panama in December 1989 and Erbil, Iraq, in 1996.
 
 The letters since April 2017 hold 11 claims about hidden or future threats. Five held up, five partly held up, and one did not.
 
 ### Did the true claims back the stated purpose?
 
-"Held up" only means that a claim was true. A second test takes each of the 39 actions that came with a claim, quotes what the official said the force was for, and asks whether that purpose still stands on the claims that held up.
+"Held up" only means that a claim was true. A second test takes each of the 39 actions that came with a claim, quotes what the official said the force was for, and asks whether that purpose still stands on what held up.
 
 | Answer | Actions | Claims that held up | Which actions |
 |---|---|---|---|
-| Yes | 24 | 35 | The rest |
-| In part | 11 | 13 | Lebanon 1958, Thailand 1962, Dominican Republic 1965, Cambodia 1970, Grenada 1983, Panama December 1989, Saudi Arabia 1990, Haiti 1994, Iraq 1998, Afghanistan and Sudan 1998, Libya 2011 |
-| No | 4 | 3 | Taiwan 1955, Taiwan 1958, Vietnam 1964, Iraq 2003 |
+| Yes | 25 | 36 | The rest |
+| In part | 11 | 12 | Taiwan 1955, Thailand 1962, Dominican Republic 1965, Cambodia 1970, Grenada 1983, Panama December 1989, Saudi Arabia 1990, Haiti 1994, Iraq 1998, Afghanistan and Sudan 1998, Libya 2011 |
+| No | 3 | 2 | Taiwan 1958, Vietnam 1964, Iraq 2003 |
 
 The table names each action by the year of the official's statement. In the files, `start` is when the action began, so the row for Taiwan 1955 starts in 1954 and the row for Vietnam 1964 starts in 1962.
 
-A yes means that every claim held up, or that the one that did not was an extra argument. In part means that some of the purpose leaned on a claim that failed, was only partly right, or cannot be settled. No means that the purpose itself did. A yes takes the official's own logic as given, so it does not say that the action was wise, lawful, or in proportion.
+A yes means that every claim held up, or that the part that did not was an extra argument (Somalia in 1992 and Erbil in 1996). In part means that some of the purpose leaned on a claim that failed, was only partly right, or cannot be settled. No means that the purpose itself did. A yes takes the official's own logic as given, so it does not say that the action was wise, lawful, or in proportion.
+
+### Was any of it staged?
+
+A false flag is an attack or other act that a government stages and blames on someone else. It counts here only when a document, a confession, a court, or an independent investigation shows it. **None has been shown to be behind any of the 41 actions.** That does not prove that there were none, because one that fooled everybody would look like an ordinary event on this list.
+
+`data/staged-incidents.csv` has 19 rows on what turned up instead.
+
+| What turned up | Rows | Where |
+|---|---|---|
+| An accusation of staging that an outside body rejected | 4 | South Korea 1950, Bosnia 1995, Kosovo 1999, Syria 2017 |
+| An event that did not happen | 1 | Vietnam, August 4, 1964 |
+| Something hidden, reworded, planted, arranged, or forged around a real event | 5 | Vietnam, August 2, 1964; Dominican Republic 1965; Libya 1986; Kuwait 1990; Iraq 2003 |
+| Since 2017: two rejected accusations and one open dispute | 3 | Syria 2018, the Caribbean 2025, Iran in June 2026 |
+| Staged by U.S. agents in covert operations, which neither list includes | 3 | Iran 1953, Guatemala 1954, Cuba 1961 |
+| U.S. plans that were never carried out | 2 | Syria 1957, Cuba 1962 |
+| Another country's, for comparison | 1 | Germany in Poland, 1939 |
+
+### Did the story change later?
+
+The first explanation of each action was compared with what officials said afterward. The story changed if a president, a cabinet-level official, or an official U.S. document set a new or bigger goal, gave a new main reason, or took back a fact used to explain the action. The change had to come while U.S. forces were still in the action or within a year of the first official word. A change of emphasis, a goal that got smaller, a change made only in secret, and a new reason from someone below cabinet level do not count.
+
+| Actions | How many | Story changed |
+|---|---|---|
+| On the main list, 1948 to 2017 | 39 | 18 |
+| In letters to Congress since 2017 | 15 | 2 |
+
+Of the 18, the first change was a new goal in ten, a new main reason in five, and a fact taken back in three. Seven came within five weeks and 14 within a year. They came under eight presidents, four from each party. Each action counts once, however many times its story moved. Later statements were found by searching the American Presidency Project for the place and reading the sentences about goals and reasons, so both numbers are minimums.
+
+### What came before the force?
+
+Each action was also sorted by what Congress and the public had been told before the first U.S. strike, landing, or deployment. It goes in the first row that fits. The rule was written before the sorting, and three clarifications were added while it was under way.
+
+| What came first | On the main list, 1948 to 2017 | Story changed later | In letters since 2017 | Story changed later |
+|---|---|---|---|---|
+| Congress voted for it | 6 | 2 of 6 | 0 | |
+| Officials made a public case, more than once, starting a month or more ahead | 5 | 2 of 5 | 3 | 1 of 3 |
+| Officials made a public case with less notice than that | 11 | 6 of 10 | 5 | 1 of 5 |
+| Only a vague warning | 6 | 2 of 6 | 0 | |
+| The first explanation came as it began, or afterward | 10 | 4 of 10 | 7 | 0 of 7 |
+| Hidden or denied while it went on, or for at least a year | 3 | 2 of 2 | 0 | |
+| **All** | **41** | **18 of 39** | **15** | **2 of 15** |
+
+A public case means that the president, a cabinet-level official, or the UN ambassador said at least one day ahead that force would or might be used, and why. "All options are open" and a refusal to rule force out count as a vague warning. A vote counts only if both chambers passed it, and a law passed earlier counts only if the president relied on it. That gives 22 of the 41 a case beforehand. It is 11 if only a vote or a month-long case counts, and 28 if every vague warning counts too. The `close_call` column explains the rows that are easiest to argue with.
+
+Of the 35 on the main list that began without a vote, five were later backed by a law: Taiwan (1955), Vietnam (1964), Lebanon (1983), northern Iraq (1991), and Somalia (1993, with a cutoff date).
 
 ## How the actions were picked
 
@@ -38,6 +85,8 @@ The letters come from New York University's [War Powers Resolution Reporting Pro
 ## How a claim was picked and graded
 
 The claims are the facts given as reasons in the first presidential address that explained the action, or in the first official statement if there was no address. Goals, values, and legal arguments are left out. Facts that make up one reason count as one claim.
+
+The grade follows the official's own words, which are in the `words_in_the_statement` column. Where one part of those words has outside backing and another part does not, the claim partly held up. A part counts only if the reason for force needs it. Evidence that the official offered for a claim is not a part, and neither is a detail such as a troop count.
 
 | Grade | What it means |
 |---|---|
@@ -52,20 +101,25 @@ U.S. records can count against a claim but not for it.
 
 An AI model did the first grading, working from the sources. A second AI grader, in a separate session with no web access, graded the 26 claims about hidden or future threats without seeing those grades and agreed on 20 of them. It also agreed on all ten easier claims mixed in as a check. Looking up the sources behind the six differences changed three grades. The second grader worked from memory, and most of its written reasons were never checked against a source, so `second-grading.csv` gives its grades and leaves the reasons out.
 
-On December 29, 2026, the first model went back through the statement and the evidence behind every claim. No grade changed, and ten claims got better sources. It had made the grades itself, so that tested the sources and added no new opinion. That evening, a review of the article on official reasons, also by AI, led to better sources for two more claims on the main list (Iraq in 1991 and Kosovo in 1999). It also changed one grade on the list of letters. The claim that Nicolás Maduro led the Cartel de los Soles went from "did not hold up" to "partly held up," because reporting from outside the government backs one part of it. On December 30, a second reading of all 39 statements turned up one reason that the list had left out, and it is now the 70th claim. President Obama said in August 2014 that ISIS had neared Erbil, where Americans were working. It held up. The same model made the second test that day, and it has had no second grader. On December 31, another review by AI changed a second grade on the list of letters. The claim that Iran was still seeking the means to have nuclear weapons in March 2026 went from "did not hold up" to "partly held up," because the Associated Press had reported that Iran would not let UN inspectors into the bombed sites or hand over its uranium enriched close to weapons grade. No person has checked the grades or the second test.
+On December 29, 2026, the first model went back through the statement and the evidence behind every claim. No grade changed, and ten claims got better sources. It had made the grades itself, so that tested the sources and added no new opinion. That evening, a review of the article on official reasons, also by AI, led to better sources for two more claims on the main list (Iraq in 1991 and Kosovo in 1999). It also changed one grade on the list of letters. The claim that Nicolás Maduro led the Cartel de los Soles went from "did not hold up" to "partly held up," because reporting from outside the government backs one part of it. On December 30, a second reading of all 39 statements turned up one reason that the list had left out, and it is now the 70th claim. President Obama said in August 2014 that ISIS had neared Erbil, where Americans were working. It held up. The same model made the second test that day, and it has had no second grader. On December 31, another review by AI changed a second grade on the list of letters. The claim that Iran was still seeking the means to have nuclear weapons in March 2026 went from "did not hold up" to "partly held up," because the Associated Press had reported that Iran would not let UN inspectors into the bombed sites or hand over its uranium enriched close to weapons grade. Later that day, the first model graded every claim on the main list again, this time on the official's exact words and with a search for evidence on both sides. Two of the short claims on the list had left out part of what the president said. Seven grades changed. Taiwan in 1955, Cambodia in 1970, and Iraq's ties to terrorists in 2003 went from "did not hold up" to "partly held up." Outside help in Lebanon in 1958 went from "partly held up" to "held up." The massacre feared in Benghazi in 2011 went from "did not hold up" to "can't tell," because the air campaign began before anyone could find out. The events in Panama in December 1989 and Erbil in 1996 went from "held up" to "partly held up." Of the 12 grades that have changed on the two lists since the first grading, ten moved in the officials' favor and two moved against them. The second grader worked from the short versions and has not seen the exact words. The first model also made the calls on changed stories, on staged incidents, and on what came before the force on December 31, and they have had no second grader. No person has checked the grades, the second test, or those calls.
 
-The grades are judgment calls. Libya in 2011, Taiwan in 1954 and 1955, the Dominican Republic in 1965, and Cambodia in 1970 are the easiest to argue with. In the second test, they are Cambodia in 1970, Haiti in 1994, Iraq in 1998, Thailand in 1962, and both Taiwan cases.
+The grades are judgment calls. Lebanon in 1958, the Dominican Republic in 1965, Cambodia in 1970, and Libya in 2011 are the easiest to argue with. In the second test, they are Cambodia in 1970, Haiti in 1994, Iraq in 1998, Thailand in 1962, and both Taiwan cases.
 
 ## Layout
 
 | Path | What it holds |
 |---|---|
-| `data/claims-worksheet.csv` | The main list, in 72 rows: 70 claims, and two actions that came with no factual claim. `case` numbers the actions, so an action with three claims has three rows |
+| `data/claims-worksheet.csv` | The main list, in 72 rows: 70 claims, and two actions that came with no factual claim. `case` numbers the actions, so an action with three claims has three rows. `words_in_the_statement` has the official's own words, with three dots between phrases from different sentences |
 | `data/second-test.csv` | The second test, one row per action, with the official's words on what the force was for and the reason for each answer |
 | `data/claims-since-2017.csv` | The 11 claims from the letters to Congress, with the letter's own words |
 | `data/war-powers-letters-2017-2026.csv` | The 27 letters, grouped into 15 actions |
 | `data/second-grading.csv` | The second grading of 36 of the 70 claims, beside the first grades and the grades now |
-| `scripts/` | Two short scripts that recount every total here. Python 3, standard library only |
+| `data/story-changes.csv` | The 39 actions with a claim: the first official words, the first change if there was one, its date, and what was searched. Where nothing changed, the first words are the purpose quoted for the second test |
+| `data/story-changes-since-2017.csv` | The same for the 15 actions in the letters |
+| `data/staged-incidents.csv` | The 19 rows on staged, faked, or hidden events and on accusations of them |
+| `data/case-first.csv` | All 41 actions: the first act and its date, the first public word and how many days ahead it came, any vote before or after, and why a call is close |
+| `data/case-first-since-2017.csv` | The same for the 15 actions in the letters |
+| `scripts/` | Four short scripts that recount every total here. Python 3, standard library only |
 
 Where a cell holds more than one link, they are separated by a semicolon with a space on each side.
 
@@ -74,14 +128,17 @@ Where a cell holds more than one link, they are separated by a semicolon with a 
 ```
 python3 -I scripts/count_claims.py
 python3 -I scripts/compare_grades.py
+python3 -I scripts/count_story_changes.py
+python3 -I scripts/count_case_first.py
 ```
 
 ## Limits
 
 - Neither list includes covert operations, so these totals do not measure how often the government misleads.
-- Only the first explanation of each action was tested. Reasons that officials added later are not counted.
+- Only the first explanation of each action was graded. Reasons that came later are counted as changes, and nobody has checked whether they were true.
+- The search for false flags looked at known accusations and declassified records, not at every archive.
 - The groups that matter most are small. Five claims are about hidden weapons, and four are about secret foreign involvement.
-- Links were checked on December 29, 2026, the two added next on December 30, and two more on December 31. Ten of the 173 sit on three sites that would not open in that check (UPI's archive, GV Wire, and the UN refugee agency). Six of the ten had been read earlier the same day, and other sources back what the other four say.
+- Links were checked on December 29, 2026, the two added next on December 30, and the rest on December 31. Ten of the 187 in the older files sit on three sites that would not open in that check (UPI's archive, GV Wire, and the UN refugee agency). Six of the ten had been read earlier the same day, and other sources back what the other four say. The links in the five files on changed stories, staged incidents, and what came before the force were opened on December 31. One was gone from its library's site that day (the Roanoke Times of August 28, 1993), and a stored copy was read.
 
 ## License
 

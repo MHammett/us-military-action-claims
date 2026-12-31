@@ -1,6 +1,6 @@
 case,place,start,claim_type,set,claim,first_grade,second_grade,second_confidence,grade_now
-4,Taiwan,1954-09-04,an enemy's plans or what would happen next,hard,China's attacks on the offshore islands were a prelude to the conquest of Formosa (Taiwan),did not hold up,partly held up,medium,did not hold up
-5,Lebanon,1958-07-15,secret foreign involvement,hard,"The revolt in Lebanon was aided by substantial arms, money, and personnel sent in from Syria",partly held up,partly held up,medium,partly held up
+4,Taiwan,1954-09-04,an enemy's plans or what would happen next,hard,China's attacks on the offshore islands were a prelude to the conquest of Formosa (Taiwan),did not hold up,partly held up,medium,partly held up
+5,Lebanon,1958-07-15,secret foreign involvement,hard,"The revolt in Lebanon was aided by substantial arms, money, and personnel sent in from Syria",partly held up,partly held up,medium,held up
 6,Taiwan,1958-08-23,an enemy's plans or what would happen next,hard,China's shelling of Quemoy was part of an ambitious plan of armed conquest,did not hold up,did not hold up,medium,did not hold up
 8,Dominican Republic,1961-11-16,an enemy's plans or what would happen next,hard,Leading figures of the Trujillo dictatorship appeared to be planning to take back control of the country,held up,held up,medium,held up
 10,Thailand,1962-05-16,an enemy's plans or what would happen next,hard,Communist forces in Laos were a threat to Thailand,can't tell,can't tell,medium,can't tell
@@ -8,7 +8,7 @@ case,place,start,claim_type,set,claim,first_grade,second_grade,second_confidence
 12,Laos,1964-04-30,secret foreign involvement,hard,"North Vietnamese army units were fighting in Laos, in violation of the 1962 accords",held up,held up,high,held up
 13,Dominican Republic,1965-04-28,an enemy's plans or what would happen next,hard,Americans and others would die in the streets without an immediate landing,can't tell,can't tell,low,can't tell
 13,Dominican Republic,1965-04-28,secret foreign involvement,hard,"Communists, many trained in Cuba, had seized the revolt and took orders from abroad",partly held up,did not hold up,high,partly held up
-14,Cambodia,1970-04-30,an enemy's plans or what would happen next,hard,North Vietnam's main forces were massing in Cambodia for major attacks on U.S. and South Vietnamese troops,did not hold up,did not hold up,medium,did not hold up
+14,Cambodia,1970-04-30,an enemy's plans or what would happen next,hard,North Vietnam's main forces were massing in Cambodia for major attacks on U.S. and South Vietnamese troops,did not hold up,did not hold up,medium,partly held up
 17,Grenada,1983-10-25,an enemy's plans or what would happen next,hard,"About 1,000 Americans might be harmed or held hostage",can't tell,can't tell,low,can't tell
 17,Grenada,1983-10-25,an enemy's plans or what would happen next,hard,Captured weapons made it clear that Cuba had planned to occupy Grenada,did not hold up,did not hold up,high,did not hold up
 21,Panama,1989-12-20,an enemy's plans or what would happen next,hard,"35,000 Americans in Panama were in imminent danger",can't tell,partly held up,low,can't tell
@@ -21,9 +21,9 @@ case,place,start,claim_type,set,claim,first_grade,second_grade,second_confidence
 36,Libya,1986-04-15,an enemy's plans or what would happen next,hard,"Libya had been planning other attacks on Americans, in addition to the Berlin disco bombing",can't tell,held up,medium,held up
 37,Afghanistan and Sudan,1998-08-20,hidden weapons,hard,A factory in Sudan was making materials for chemical weapons,did not hold up,did not hold up,high,did not hold up
 37,Afghanistan and Sudan,1998-08-20,an enemy's plans or what would happen next,hard,Bin Laden's network was planning more attacks on Americans,held up,held up,high,held up
-38,Iraq,2003-03-20,secret foreign involvement,hard,"Iraq had aided, trained, and harbored al-Qaeda",did not hold up,did not hold up,high,did not hold up
+38,Iraq,2003-03-20,secret foreign involvement,hard,"Iraq had aided, trained, and harbored al-Qaeda",did not hold up,did not hold up,high,partly held up
 38,Iraq,2003-03-20,hidden weapons,hard,Iraq still had some of the most lethal weapons ever devised,did not hold up,did not hold up,high,did not hold up
-39,Libya,2011-03-19,an enemy's plans or what would happen next,hard,"If the U.S. had waited one more day, Benghazi could have suffered a massacre",did not hold up,did not hold up,medium,did not hold up
+39,Libya,2011-03-19,an enemy's plans or what would happen next,hard,"If the U.S. had waited one more day, Benghazi could have suffered a massacre",did not hold up,did not hold up,medium,can't tell
 40,Iraq and Syria,2014-08-08,an enemy's plans or what would happen next,hard,ISIS meant to wipe out the Yazidis,held up,held up,high,held up
 9,Vietnam,1962-02-01,an event,control,"North Vietnam attacked U.S. destroyers in the Gulf of Tonkin on August 4, 1964",did not hold up,did not hold up,high,did not hold up
 15,Jordan crisis,1970-09-10,an event,control,Syria had sent tanks into Jordan,held up,held up,high,held up
