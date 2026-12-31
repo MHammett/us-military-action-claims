@@ -25,6 +25,8 @@ The letters since April 2017 hold 11 claims about hidden or future threats. Five
 | In part | 11 | 13 | Lebanon 1958, Thailand 1962, Dominican Republic 1965, Cambodia 1970, Grenada 1983, Panama December 1989, Saudi Arabia 1990, Haiti 1994, Iraq 1998, Afghanistan and Sudan 1998, Libya 2011 |
 | No | 4 | 3 | Taiwan 1955, Taiwan 1958, Vietnam 1964, Iraq 2003 |
 
+The table names each action by the year of the official's statement. In the files, `start` is when the action began, so the row for Taiwan 1955 starts in 1954 and the row for Vietnam 1964 starts in 1962.
+
 A yes means that every claim held up, or that the one that did not was an extra argument. In part means that some of the purpose leaned on a claim that failed, was only partly right, or cannot be settled. No means that the purpose itself did. A yes takes the official's own logic as given, so it does not say that the action was wise, lawful, or in proportion.
 
 ## How the actions were picked
