@@ -61,7 +61,8 @@ for answer in ("yes", "in part", "no"):
     print("  second test '%s': %d of %d changed" % (answer, sum(r["changed"] == "yes" for r in group), len(group)))
 
 newer = load("story-changes-since-2017.csv")
-print("since 2017: the story changed in %d of %d actions" % (sum(r["changed"] == "yes" for r in newer), len(newer)))
+print("since 2017: the story changed in %d of %d actions; close calls: %d" % (
+    sum(r["changed"] == "yes" for r in newer), len(newer), sum(bool(r["close_call"]) for r in newer if r["changed"] == "yes")))
 for r in newer:
     if r["changed"] == "yes":
         print("    %5d  %s" % (int(r["days_until_the_change"]), r["action_name"]))
