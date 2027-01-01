@@ -1,6 +1,6 @@
 # Official reasons for U.S. military action: 70 claims, checked
 
-Data behind two forthcoming mikehammett.net articles by Mike Hammett: one on how well the official reasons for U.S. military action have held up, and one on how U.S. interventions have turned out. The main list has the facts that presidents and their officials gave as reasons for 41 U.S. military actions from 1948 to 2017, what turned up later, and a grade for each one. A second list does the same for letters that presidents sent Congress from April 2017 through early November 2026.
+Data behind a forthcoming five-part mikehammett.net series by Mike Hammett on U.S. foreign intervention. Part 3, on how well the official reasons have held up, uses nearly all of it, and parts 4 and 5 use some of the counts. The main list has the facts that presidents and their officials gave as reasons for 41 U.S. military actions from 1948 to 2017, what turned up later, and a grade for each one. A second list does the same for letters that presidents sent Congress from April 2017 through early November 2026.
 
 ## Results
 
@@ -66,14 +66,14 @@ Officials exaggerated at other times too. This covers only the first statement a
 
 A false flag is an attack or other act that a government stages and blames on someone else. It counts here only when a document, a confession, a court, or an independent investigation shows it. **None has been shown to be behind any of the 41 actions.** That does not prove that there were none, because one that fooled everybody would look like an ordinary event on this list.
 
-`data/staged-incidents.csv` has 19 rows on what turned up instead.
+`data/staged-incidents.csv` has 20 rows on what turned up instead.
 
 | What turned up | Rows | Where |
 |---|---|---|
 | An accusation of staging that an outside body rejected | 4 | South Korea 1950, Bosnia 1995, Kosovo 1999, Syria 2017 |
 | An event that did not happen | 1 | Vietnam, August 4, 1964 |
 | Something hidden, reworded, planted, arranged, or forged around a real event | 5 | Vietnam, August 2, 1964; Dominican Republic 1965; Libya 1986; Kuwait 1990; Iraq 2003 |
-| Since 2017: two rejected accusations and one open dispute | 3 | Syria 2018, the Caribbean 2025, Iran in June 2026 |
+| Since 2017: two rejected accusations and two open disputes over who attacked | 4 | Syria 2018, the Caribbean 2025, Iraq in December 2019, Iran in June 2026 |
 | Staged by U.S. agents in covert operations, which neither list includes | 3 | Iran 1953, Guatemala 1954, Cuba 1961 |
 | U.S. plans that were never carried out | 2 | Syria 1957, Cuba 1962 |
 | Another country's, for comparison | 1 | Germany in Poland, 1939 |
@@ -161,7 +161,7 @@ The grades are judgment calls. Lebanon in 1958, the Dominican Republic in 1965, 
 | `data/exaggerations.csv` | The 39 first statements and the 15 newer actions: the words, what was real, how it was stretched, what the evidence shows, any doubt inside the government by then, and why a call is close |
 | `data/story-changes.csv` | The 39 actions with a claim: the first official words, the first change if there was one, its date, what was searched, and why a call is close. Where nothing changed, the first words are the purpose quoted for the second test |
 | `data/story-changes-since-2017.csv` | The same for the 15 actions in the letters |
-| `data/staged-incidents.csv` | The 19 rows on staged, faked, or hidden events and on accusations of them |
+| `data/staged-incidents.csv` | The 20 rows on staged, faked, or hidden events, on accusations of them, and on two open disputes |
 | `data/case-first.csv` | All 41 actions: the first act and its date, the first public word and how many days ahead it came, any vote before or after, and why a call is close |
 | `data/case-first-since-2017.csv` | The same for the 15 actions in the letters |
 | `data/second-sort.csv` | Both readers' answers on exaggerations, changed stories, and what came first, the answer now, and what settled each difference |
