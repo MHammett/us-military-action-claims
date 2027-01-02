@@ -62,12 +62,12 @@ for c in load("claims-worksheet.csv"):
 hidden = [r for r in ex if grades[r["case_or_action"]] == {"held up"}]
 print("\nExaggerated, although every graded claim held up: %d" % len(hidden), [r["place"] + " " + r["start_or_letter_date"][:4] for r in hidden])
 false = {r["case_or_action"] for r in rows if r["source"] == "statement" and r["result"].startswith("false")}
-short = {r["case"] for r in load("second-test.csv") if r["does_the_purpose_rest_on_claims_that_held_up"] != "yes"}
+short = {r["case"]: r["close_call"] for r in load("second-test.csv") if r["does_the_purpose_rest_on_claims_that_held_up"] != "yes"}
 changes = [r for r in load("story-changes.csv") if r["changed"] == "yes"]
-print("Exaggerated, and the true claims fell short of the purpose: %d" % len({r["case_or_action"] for r in ex} & short))
+print("Exaggerated, and the true claims fell short of the purpose: %d" % len({r["case_or_action"] for r in ex} & set(short)))
 every = {r["case_or_action"]: r for r in rows if r["source"] == "statement"}
-for label, some, moved in (("counting every close call as a problem", ex, changes),
-                           ("counting no close call as a problem", [r for r in ex if not r["close_call"]], [r for r in changes if not r["close_call"]])):
-    ok = set(every) - false - short - {r["case_or_action"] for r in some} - {r["case"] for r in moved}
+for label, some, moved, fell in (("counting every close call as a problem", ex, changes, set(short)),
+                           ("counting no close call as a problem", [r for r in ex if not r["close_call"]], [r for r in changes if not r["close_call"]], {c for c, why in short.items() if not why})):
+    ok = set(every) - false - fell - {r["case_or_action"] for r in some} - {r["case"] for r in moved}
     print("None of the three problems, %s: %d of %d" % (label, len(ok), len(every)),
           sorted(every[c]["place"] + " " + every[c]["start_or_letter_date"][:7] for c in ok))
